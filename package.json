@@ -29,7 +29,7 @@
     "build": "pie-wot bake all --out ./out --prune"
   },
   "dependencies": {
-    "@pietrovich/wot-utils": "^0.3.0"
+    "@pietrovich/wot-utils": "^0.3.2"
   },
   "allowScripts": {
     "sharp@0.34.5": true
