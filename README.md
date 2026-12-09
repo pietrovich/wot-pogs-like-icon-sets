@@ -21,7 +21,7 @@ but we'll see what can be done.
 
 | Directory                   | Description                    |                                                                                                                                 |
 |-----------------------------|--------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
-| `PogS-color-simple`         | Minimalistic "Color" variety   | ![china-Ch01_Type59.png](PogS-color-simple/res_mods/version/gui/maps/icons/vehicle/china-Ch01_Type59.png) |
+| `PogS-color-simple`         | Minimalistic "Color" variety   | ![china-Ch01_Type59.png](PogS-color-simple/res_mods/version/gui/maps/icons/vehicle/contour/china-Ch01_Type59.png) |
 | `PogS-clear-simple`         | Minimalistic "Clear" variety   | ![china-Ch01_Type59.png](PogS-clear-simple/res_mods/version/gui/maps/icons/vehicle/contour/china-Ch01_Type59.png) |
 | `PogS-color-dmg-rld-fsr-vr` | DMG-RLD-FSR-VR "Color" variety | ![china-Ch01_Type59.png](PogS-color-DMG-RLD-FSR-VR/res_mods/version/gui/maps/icons/vehicle/contour/china-Ch01_Type59.png) |
 | `PogS-clear-dmg-rld-fsr-vr` | DMG-RLD-FSR-VR "Clear" variety | ![china-Ch01_Type59.png](PogS-clear-DMG-RLD-FSR-VR/res_mods/version/gui/maps/icons/vehicle/contour/china-Ch01_Type59.png) |
