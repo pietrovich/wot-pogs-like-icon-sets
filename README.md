@@ -3,7 +3,7 @@
 Ready-to-use PogS-like icon sets for World of Tanks — re-packed game atlases and contour icons that can be dropped
 straight into the game directory. Available as raw patched resources (see PogS-* directories) or packed into `.zip` archives (check latest [Releases](https://github.com/pietrovich/wot-pogs-like-icon-sets/releases/latest)).
 
-Built with [pie-wot](https://github.com/pietrovich/wot-utils) cli from **WoT 2.4.2.1.1011** resources and whatever data could
+Built with [pie-wot](https://github.com/pietrovich/wot-utils) cli from **WoT 2.4.2.2.1018** resources and whatever data could
 be picked from Wargaming API. Updated periodically to follow game updates.
 
 ## What is this?
